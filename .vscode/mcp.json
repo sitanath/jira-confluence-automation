@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "echo-windows": {
+      "command": "powershell",
+      "args": ["-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/path/to/mcp-echo.ps1"]
+    },
+    "time-server": {
+      "command": "powershell",
+      "args": ["-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/path/to/mcp-time.ps1"]
+    }
+  },
+  "servers": {
+    "github": {
+      "type": "http",
+      "url": "https://api.githubcopilot.com/mcp/"
+    }
+  }
+}
